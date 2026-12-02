@@ -158,3 +158,61 @@ section ul {
   flex-wrap: wrap;
   gap: 15px;
 }
+/* SPRINT 3 - ABOUT ME */
+
+.biografia,
+.experiencia,
+.educacion,
+.valores {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.biografia h2,
+.experiencia h2,
+.educacion h2,
+.valores h2 {
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.valores ul {
+    padding-left: 20px;
+    list-style: disc;
+}
+
+.valores li {
+    margin-bottom: 10px;
+}
+/* Marco Polaroid */
+
+.polaroid {
+    background-color: white;
+    padding: 12px 12px 20px;
+    width: 250px;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: 20px auto;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transform: rotate(-3deg);
+    transition: transform 0.3s ease;
+}
+
+.polaroid img {
+    width: 100%;
+    display: block;
+}
+
+.polaroid figcaption {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: 500;
+    color: var(--primary);
+}
+
+.polaroid:hover {
+    transform: rotate(0deg) scale(1.05);
+}
