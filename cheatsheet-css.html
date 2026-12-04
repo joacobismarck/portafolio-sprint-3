@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Cheatsheet CSS3 | Mi Portfolio</title>
+
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script type="module" src="js/main.js"></script>
+</head>
+
+<body>
+
+  <div id="header"></div>
+
+  <main class="cheatsheet-page">
+
+    <h1>CSS3 Cheatsheet</h1>
+
+    <p>Guía rápida de estilos, diseño y propiedades fundamentales de CSS3.</p>
+
+    <div class="cheatsheet-layout">
+
+      <aside class="cheatsheet-sidebar">
+        <h3>Contenido</h3>
+
+        <nav>
+          <ul>
+            <li><a href="#selectores">Selectores</a></li>
+            <li><a href="#colores">Colores y tipografía</a></li>
+            <li><a href="#boxmodel">Box Model</a></li>
+            <li><a href="#flexbox">Flexbox</a></li>
+            <li><a href="#grid">CSS Grid</a></li>
+            <li><a href="#position">Posicionamiento</a></li>
+            <li><a href="#variables">Variables CSS</a></li>
+            <li><a href="#responsive">Diseño responsive</a></li>
+            <li><a href="#animaciones">Animaciones</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <div class="cheatsheet-content">
+
+        <section id="selectores">
+          <h2>1. Selectores</h2>
+
+          <p>Permiten seleccionar los elementos HTML que queremos modificar.</p>
+
+          <pre><code>/* Selector de etiqueta */
+p {
+  color: black;
+}
+
+/* Selector de clase */
+.card {
+  background: white;
+}
+
+/* Selector de ID */
+#header {
+  padding: 20px;
+}
+
+/* Pseudoclase */
+a:hover {
+  color: blue;
+}</code></pre>
+        </section>
+
+        <section id="colores">
+          <h2>2. Colores y tipografía</h2>
+
+          <pre><code>body {
+  background-color: #F8FAFC;
+  color: #1E293B;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
+}</code></pre>
+        </section>
+
+        <section id="boxmodel">
+          <h2>3. Box Model</h2>
+
+          <p>Cada elemento está formado por contenido, padding, borde y margen.</p>
+
+          <pre><code>.card {
+  width: 300px;
+  padding: 20px;
+  border: 1px solid gray;
+  margin: 15px;
+  box-sizing: border-box;
+}</code></pre>
+        </section>
+
+        <section id="flexbox">
+          <h2>4. Flexbox</h2>
+
+          <p>Permite organizar elementos en una fila o columna.</p>
+
+          <pre><code>.container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}</code></pre>
+        </section>
+
+        <section id="grid">
+          <h2>5. CSS Grid</h2>
+
+          <p>Permite organizar elementos mediante filas y columnas.</p>
+
+          <pre><code>.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Columnas adaptables */
+.grid-responsive {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}</code></pre>
+        </section>
+
+        <section id="position">
+          <h2>6. Posicionamiento</h2>
+
+          <pre><code>.elemento {
+  position: relative;
+}
+
+.elemento-absoluto {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.menu {
+  position: sticky;
+  top: 20px;
+}
+
+.boton-flotante {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}</code></pre>
+        </section>
+
+        <section id="variables">
+          <h2>7. Variables CSS</h2>
+
+          <p>Permiten reutilizar valores y mantener un diseño consistente.</p>
+
+          <pre><code>:root {
+  --primary: #1E293B;
+  --accent: #0D9488;
+  --neutral: #F8FAFC;
+}
+
+body {
+  color: var(--primary);
+  background: var(--neutral);
+}
+
+button {
+  background: var(--accent);
+}</code></pre>
+        </section>
+
+        <section id="responsive">
+          <h2>8. Diseño responsive</h2>
+
+          <p>Las media queries permiten adaptar el diseño a diferentes pantallas.</p>
+
+          <pre><code>@media (max-width: 768px) {
+
+  .container {
+    flex-direction: column;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+}</code></pre>
+        </section>
+
+        <section id="animaciones">
+          <h2>9. Transiciones y animaciones</h2>
+
+          <pre><code>.card {
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.elemento {
+  animation: aparecer 1s ease;
+}</code></pre>
+        </section>
+
+        <a href="index.html#cheatsheets">
+          ← Volver a Cheatsheets
+        </a>
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <div id="footer"></div>
+
+</body>
+</html>

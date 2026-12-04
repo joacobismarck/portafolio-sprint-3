@@ -1,12 +1,10 @@
 export const header = `
   <header>
     <div class="container">
-      <h1>
-        <a href="index.html">JP</a>
-      </h1>
 
-      <button id="theme-toggle" class="theme-toggle"
-        aria-label="Cambiar tema">
+      <h1><a href="index.html">JP</a></h1>
+
+      <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar tema">
         <span class="sun-icon">☀️</span>
         <span class="moon-icon">🌙</span>
       </button>
@@ -19,11 +17,12 @@ export const header = `
         <ul>
           <li><a href="about.html">About</a></li>
           <li><a href="index.html#skills">Skills</a></li>
-          <li><a href="#">Cheatsheets</a></li>
-          <li><a href="#">Recursos</a></li>
+          <li><a href="index.html#cheatsheets">Cheatsheets</a></li>
+          <li><a href="recursos.html">Recursos</a></li>
           <li><a href="contacto.html">Contacto</a></li>
         </ul>
       </nav>
+
     </div>
   </header>
 `;
@@ -31,8 +30,7 @@ export const header = `
 export const footer = `
   <footer>
     <div class="container">
-      <p>© ${new Date().getFullYear()} Joaquín Perdomo.
-      Todos los derechos reservados.</p>
+      <p>© ${new Date().getFullYear()} Joaquín Perdomo. Todos los derechos reservados.</p>
     </div>
   </footer>
 `;

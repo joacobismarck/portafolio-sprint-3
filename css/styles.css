@@ -430,3 +430,282 @@ footer {
     font-size: 24px;
   }
 }
+/* =========================
+   SPRINT 5 - CHEATSHEETS
+========================= */
+
+#cheatsheets-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+  margin-top: 25px;
+}
+
+.cheatsheet-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 15px;
+  background: #ffffff;
+  padding: 30px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.cheatsheet-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent);
+}
+
+.cheatsheet-card h3 {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* =========================
+   SPRINT 5 - RECURSOS
+========================= */
+
+.resources-section h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+#resources-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 30px 0;
+}
+
+.resource-tab {
+  padding: 12px 18px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--primary);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.resource-tab:hover {
+  border-color: var(--accent);
+}
+
+.resource-tab.active {
+  background: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
+}
+
+.resource-panel {
+  display: none;
+}
+
+.resource-panel.active {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  animation: resourceFade 0.4s ease;
+}
+
+.resource-card {
+  background: #ffffff;
+  padding: 25px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.resource-card:hover {
+  transform: translateY(-5px);
+}
+
+.resource-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.resource-card a {
+  color: var(--accent);
+}
+
+@keyframes resourceFade {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* MODO OSCURO */
+
+body.dark-mode .cheatsheet-card,
+body.dark-mode .resource-card {
+  background: #1E293B;
+}
+
+body.dark-mode .resource-card a {
+  color: #5EEAD4;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  #cheatsheets-list,
+  .resource-panel.active {
+    grid-template-columns: 1fr;
+  }
+
+  .resource-tab {
+    flex: 1 1 140px;
+  }
+
+  .resources-section h1 {
+    font-size: 26px;
+  }
+}
+/* =========================
+   SPRINT 5 - GUÍAS EDUCATIVAS
+========================= */
+
+.cheatsheet-page h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.cheatsheet-layout {
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  gap: 30px;
+  align-items: start;
+  margin-top: 30px;
+}
+
+/* Menú lateral */
+
+.cheatsheet-sidebar {
+  position: sticky;
+  top: 20px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+.cheatsheet-sidebar h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.cheatsheet-sidebar li {
+  margin-bottom: 15px;
+}
+
+.cheatsheet-sidebar a {
+  transition: color 0.3s ease;
+}
+
+.cheatsheet-sidebar a:hover {
+  color: var(--accent);
+}
+
+/* Contenido de las guías */
+
+.cheatsheet-content {
+  min-width: 0;
+}
+
+.cheatsheet-content section {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 25px;
+  scroll-margin-top: 25px;
+}
+
+.cheatsheet-content h2 {
+  margin-bottom: 15px;
+}
+
+.cheatsheet-content p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.cheatsheet-content ul {
+  list-style: disc;
+  padding-left: 25px;
+  line-height: 1.8;
+}
+
+/* Bloques de código */
+
+.cheatsheet-content pre {
+  background: #0F172A;
+  color: #E2E8F0;
+  padding: 20px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin-top: 15px;
+}
+
+.cheatsheet-content code {
+  font-family: monospace;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.cheatsheet-content > a {
+  display: inline-block;
+  background: var(--accent);
+  color: #ffffff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+/* Modo oscuro */
+
+body.dark-mode .cheatsheet-sidebar,
+body.dark-mode .cheatsheet-content section {
+  background: #1E293B;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .cheatsheet-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .cheatsheet-sidebar {
+    display: none;
+  }
+
+  .cheatsheet-page h1 {
+    font-size: 26px;
+  }
+
+  .cheatsheet-content section {
+    padding: 15px;
+  }
+
+  .cheatsheet-content pre {
+    padding: 15px;
+  }
+}
