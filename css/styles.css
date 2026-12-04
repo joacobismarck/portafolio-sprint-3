@@ -216,3 +216,217 @@ section ul {
 .polaroid:hover {
     transform: rotate(0deg) scale(1.05);
 }
+/* ======================================
+   SPRINT 4 - GENERANDO DINAMISMO
+====================================== */
+
+/* ===== TRANSICIONES ===== */
+
+body {
+  transition: background-color 0.3s ease,
+              color 0.3s ease;
+}
+
+/* ===== BOTÓN MODO OSCURO ===== */
+
+.theme-toggle {
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 8px;
+  transition: transform 0.3s ease;
+}
+
+.theme-toggle:hover {
+  transform: scale(1.15);
+}
+
+.sun-icon {
+  display: none;
+}
+
+.moon-icon {
+  display: inline;
+}
+
+.dark-mode .sun-icon {
+  display: inline;
+}
+
+.dark-mode .moon-icon {
+  display: none;
+}
+
+/* ===== MODO OSCURO ===== */
+
+body.dark-mode {
+  --primary: #F1F5F9;
+  --secondary: #94A3B8;
+  --neutral: #0F172A;
+  --border: #475569;
+
+  background-color: var(--neutral);
+  color: var(--primary);
+}
+
+.dark-mode header,
+.dark-mode footer {
+  background-color: #020617;
+  color: #F1F5F9;
+}
+
+.dark-mode .biografia,
+.dark-mode .experiencia,
+.dark-mode .educacion,
+.dark-mode .valores,
+.dark-mode .skill-card {
+  background-color: #1E293B;
+  color: #F1F5F9;
+}
+
+.dark-mode .polaroid {
+  background-color: #334155;
+}
+
+.dark-mode form input,
+.dark-mode form textarea {
+  background-color: #1E293B;
+  color: #F1F5F9;
+}
+
+.dark-mode .menu-toggle {
+  color: #F1F5F9;
+}
+
+/* ===== CONTENIDO PRINCIPAL ===== */
+
+main {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+main section {
+  margin-bottom: 35px;
+}
+
+main h2 {
+  font-size: 28px;
+  font-weight: var(--font-bold);
+  margin-bottom: 20px;
+}
+
+/* ===== HABILIDADES DINÁMICAS ===== */
+
+#skills-list {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit, minmax(230px, 1fr)
+  );
+  gap: 25px;
+  margin-top: 25px;
+}
+
+.skill-card {
+  background-color: white;
+  padding: 25px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.skill-card img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.skill-card h3 {
+  font-size: 22px;
+  font-weight: var(--font-bold);
+  margin-bottom: 10px;
+}
+
+.skill-level {
+  color: var(--accent);
+  font-weight: var(--font-bold);
+  text-transform: capitalize;
+  margin-bottom: 10px;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.skill-tags span {
+  background-color: var(--accent);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+  background-color: var(--primary);
+  color: var(--neutral);
+  text-align: center;
+  padding: 25px 15px;
+  margin-top: 30px;
+}
+
+/* ===== ANIMACIÓN MENÚ ===== */
+
+.menu-toggle {
+  transition: transform 0.3s ease;
+}
+
+.menu-toggle.active {
+  transform: rotate(90deg);
+}
+
+/* ===== RESPONSIVE SPRINT 4 ===== */
+
+@media (max-width: 768px) {
+
+  header .container {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  header .nav-links {
+    display: none;
+    width: 100%;
+  }
+
+  header .nav-links.active {
+    display: block;
+  }
+
+  header nav ul {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px 0;
+  }
+
+  #skills-list {
+    grid-template-columns: 1fr;
+  }
+
+  main h2 {
+    font-size: 24px;
+  }
+}

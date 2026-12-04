@@ -1,6 +1,19 @@
-const menuToggle = document.querySelector(".menu-toggle");
-const nav = document.querySelector("header nav");
+import { header, footer } from "./templates/template.js";
+import darkMode from "./utils/darkMode.js";
+import menu from "./utils/menu.js";
+import skillsList from "./utils/skillsList.js";
 
-menuToggle.addEventListener("click", () => {
-  nav.classList.toggle("active");
-});
+const headerContainer = document.querySelector("#header");
+const footerContainer = document.querySelector("#footer");
+
+if (headerContainer) {
+  headerContainer.innerHTML = header;
+}
+
+if (footerContainer) {
+  footerContainer.innerHTML = footer;
+}
+
+darkMode();
+menu();
+skillsList();
