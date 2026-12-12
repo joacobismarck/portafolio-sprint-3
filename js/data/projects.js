@@ -4,7 +4,7 @@ export const projects = [
     description: "Portfolio web responsive con modo oscuro, habilidades, cheatsheets, recursos, información meteorológica y formulario de contacto.",
     technologies: ["HTML", "CSS", "JavaScript", "API REST"],
     github: "https://github.com/joacobismarck/portafolio-sprint-3",
-    demo: ""
+    demo: "https://joacobismarck.github.io/portafolio-sprint-3/"
   },
   {
     name: "Ejercicios Sprint 4",
