@@ -1,45 +1,59 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contacto | Mi Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" href="css/reset.css">
-    <link rel="stylesheet" href="css/styles.css">
+  <title>Contacto | Mi Portfolio</title>
 
-    <script type="module" src="js/main.js"></script>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script type="module" src="js/main.js"></script>
 </head>
 
 <body>
 
-    <div id="header"></div>
+  <div id="header"></div>
 
-    <main>
-        <section>
-            <h2>Contacto</h2>
+  <main>
 
-            <p>Si quieres ponerte en contacto conmigo, puedes completar el siguiente formulario.</p>
+    <section>
+      <h1>Contacto</h1>
 
-            <form>
-                <label for="nombre">Nombre:</label>
-                <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+      <p>
+        Si quieres contactar conmigo, colaborar en algún
+        proyecto o realizar una consulta, puedes utilizar
+        el siguiente formulario.
+      </p>
 
-                <label for="email">Email:</label>
-                <input type="email" id="email" name="email" required>
+      <form action="https://formsubmit.co/perdomojoaquin675@gmail.com" method="POST">
 
-                <label for="asunto">Asunto:</label>
-                <input type="text" id="asunto" name="asunto" required>
+        <input type="hidden" name="_subject" value="Nuevo mensaje desde CV Portfolio">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
 
-                <label for="mensaje">Mensaje:</label>
-                <textarea id="mensaje" name="mensaje" required></textarea>
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" required>
 
-                <button type="submit">Enviar mensaje</button>
-            </form>
-        </section>
-    </main>
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" required>
 
-    <div id="footer"></div>
+        <label for="asunto">Asunto</label>
+        <input type="text" id="asunto" name="asunto" required>
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="6" required></textarea>
+
+        <button type="submit">Enviar mensaje</button>
+
+      </form>
+
+    </section>
+
+  </main>
+
+  <div id="footer"></div>
 
 </body>
 </html>

@@ -4,6 +4,10 @@ export const header = `
 
       <h1><a href="index.html">JP</a></h1>
 
+      <div id="weather-widget" class="weather-widget">
+        Cargando clima...
+      </div>
+
       <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar tema">
         <span class="sun-icon">☀️</span>
         <span class="moon-icon">🌙</span>
@@ -18,6 +22,7 @@ export const header = `
           <li><a href="about.html">About</a></li>
           <li><a href="index.html#skills">Skills</a></li>
           <li><a href="index.html#cheatsheets">Cheatsheets</a></li>
+          <li><a href="index.html#projects">Proyectos</a></li>
           <li><a href="recursos.html">Recursos</a></li>
           <li><a href="contacto.html">Contacto</a></li>
         </ul>
